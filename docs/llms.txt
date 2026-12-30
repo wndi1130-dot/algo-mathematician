@@ -1,0 +1,42 @@
+# algo-mathematician — Verified Hypergraph Ramsey Lower Bounds and Breakthrough Atlas
+
+> Machine-checked R(4,4,4;3) at least 110 (+7 over Dec 2026 public record 103) in pure-kernel Lean 4.35.0, zero-unsafe Rust solvers, independent Python -O verifiers, structural invariants, and the Math and Algorithm Breakthrough Knowledge Pack v2.0.
+
+- Canonical URL: https://wndi1130-dot.github.io/algo-mathematician/
+- Repository: https://github.com/wndi1130-dot/algo-mathematician
+- Updated: 2026-12-31
+
+## Verified R(4,4,4;3) Staircase Witnesses
+
+- R(4,4,4;3) >= 103 (n=102, 2xF_49 + 4 fixed): 3,508 triple orbits, 4,249,575 exhaustive 4-subsets verified, (3,1,0) guard=38.43%, parent preserved=94.12%, sha256=33c9a5126c39 (`witnesses/r4443/R4443_n102_ext_n102_plus1.txt`)
+- R(4,4,4;3) >= 104 (n=103, 2xF_49 + 5 fixed): 3,619 triple orbits, 4,421,275 exhaustive 4-subsets verified, (3,1,0) guard=38.13%, parent preserved=87.79%, sha256=10aac689567b (`witnesses/r4443/R4443_n103_ext_n103_plus1.txt`)
+- R(4,4,4;3) >= 105 (n=104, 2xF_49 + 6 fixed): 3,736 triple orbits, 4,598,126 exhaustive 4-subsets verified, (3,1,0) guard=38.33%, parent preserved=94.96%, sha256=b3a6a4345f87 (`witnesses/r4443/R4443_n104_ext_n104_plus1.txt`)
+- R(4,4,4;3) >= 106 (n=105, 2xF_49 + 7 fixed): 3,860 triple orbits, 4,780,230 exhaustive 4-subsets verified, (3,1,0) guard=38.19%, parent preserved=88.99%, sha256=60533dfd032a (`witnesses/r4443/R4443_n105_ext_n105_plus1.txt`)
+- R(4,4,4;3) >= 107 (n=106, 14xZ_7 + 8 fixed): 27,608 triple orbits, 4,967,690 exhaustive 4-subsets verified, (3,1,0) guard=38.08%, parent preserved=94.61%, sha256=cc8b4b56e423 (`witnesses/r4443/R4443_n106_ext_n106_plus1.txt`)
+- R(4,4,4;3) >= 108 (n=107, 14xZ_7 + 9 fixed): 28,427 triple orbits, 5,160,610 exhaustive 4-subsets verified, (3,1,0) guard=38.22%, parent preserved=97.73%, sha256=6922a247ec49 (`witnesses/r4443/R4443_n107_ext_n107_plus1.txt`)
+- R(4,4,4;3) >= 109 (n=108, 14xZ_7 + 10 fixed): 29,268 triple orbits, 5,359,095 exhaustive 4-subsets verified, (3,1,0) guard=38.39%, parent preserved=89.50%, sha256=0fb37457eca8 (`witnesses/r4443/R4443_n108_ext_n108_plus1.txt`)
+- R(4,4,4;3) >= 110 (n=109, 14xZ_7 + 11 fixed): 30,132 triple orbits, 5,563,251 exhaustive 4-subsets verified, (3,1,0) guard=38.60%, parent preserved=87.08%, sha256=c1ad2a879373 (`witnesses/r4443/R4443_n109_ext_n109_plus1.txt`)
+
+## Live Prior-Art Audit (Dec 31, 2026)
+
+- R(4,4,4;3): prior=>= 103 (Hashimoto, zenodo.24624899, Nov 2026, Z_98+4, no Lean 4) | repo=>= 110* (n=109, +7 over record; R_6(5;4) > 2^109 = 128x prior stepping-up) | verify=Pure-kernel Lean 4.35.0 (67.9s) + zero-unsafe Rust + Python -O (7 negative controls)
+- R(5,7;4): prior=>= 859 archived (arXiv:2612.00040, PGL(2,857)); unarchived Reddit claim 865 | repo=Positive control q=857 verified in 0.24s (Rust) / 3.8s (Python); 5-coprime PGL/PSL hunter shipped | verify=Zero-unsafe Rust CEGAR-probSAT + clean-room Python verifier (4 negative controls)
+- R(6,6;4): prior=>= 685 archived (zenodo.24624899); >= 633 Lean 4 (hexagon:2612.00301v1) | repo=Tracked in live record ledger (no unverified claim) | verify=64-source primary literature audit
+- R(6,6;5): prior=>= 89 (zenodo.24933025, AGL(1,83)+5, dual-kernel Lean 4, Dec 2026) | repo=Tracked in live record ledger + AGammaL(1,128) annealed entropy map | verify=64-source primary literature audit
+
+## Mathematical & Algorithmic Discoveries
+
+- Antiferromagnetic Guard-Crystal Phase: Across all 9 verified rungs (n=101..109), valid 3-colorings strongly suppress rainbow 4-subsets (2,1,1) to 34.94%-35.42% (-9.0% vs 44.44% random) while concentrating tight guard 4-subsets (3,1,0) at 38.08%-39.14% (+8.5% vs 29.63% random), with ~93.3% rigid orbits and stable color shares [34.1%, 29.8%, 36.0%].
+- Apex-Clone (Blow-Up) Warm Start & Basin-Radius Damage Law: Cloning an existing fixed apex guarantees zero violations on every 4-subset avoiding the cloned pair, cutting initial unsatisfied clauses 10x (from ~310 to ~32) and cracking n=107 in 0.9s with 97.73% parent crystal preservation. Replacing uniform percentage kicks with clause-anchored kicks (k=1..12) and hot/cold probSAT cb ladders broke n=107, n=108, and n=109.
+- Subgroup-Lifting Staircase & Exact Group-Compressed Entropy Barrier: Descending the subgroup lattice AGL^(16)(1,F_49) (|G|=147) -> F_49 (|G|=49) -> Z_7 (|G|=7) -> {id} relaxes guard tension before packing additional fixed apexes. Exact degenerate-clause first-moment counting places the annealed barrier of 14xZ_7+r at n~113 (Lambda(112)=+144, Lambda(114)=-332) because 2+2 block clauses carry 10.7x entropy cost ln(3/2), whereas symmetry-free {id} lifts the first-moment threshold to n*=3+4*ln(3)/ln(27/26)~119.45.
+- Exact Obstruction Lemmas & False Partite-Trap Diagnosis: Proved additive sum colorings lambda(x+y+z) fail unconditionally at n>=10; proved Hill-Irving 2-graph stepping-up caps at n=16; proved multi-block cold starts like 3x37+0 jam in false low-energy minima forced into 2-colorings exceeding R(4,4;3)=13.
+
+## Lean 4 Certificates
+
+- R4_4_4_3_ge_110 (lean/Solution.lean): axioms=[propext, Classical.choice, Quot.sound] [Pure-kernel Lean 4.35.0 verified (67.9s, 11/11 jobs, zero Mathlib/sorry/native_decide)]
+
+## Offline Reproduction
+
+- `python -O verify/verify_r4443_independent.py --self-test witnesses/r4443/R4443_n109_ext_n109_plus1.txt`
+- `python -O verify/verify_r4443_independent.py witnesses/r4443/R4443_n*.txt`
+- `cargo test --release --manifest-path solvers/r4443-hunt/Cargo.toml`

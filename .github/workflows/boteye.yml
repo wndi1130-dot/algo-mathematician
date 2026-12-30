@@ -1,0 +1,20 @@
+name: BotEye AI Visibility & Grounding Gate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  boteye:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Run BotEye deterministic RLVR check on docs/
+        uses: wndi1130-dot/boteye/action@main
+        with:
+          target: ./docs
+          expect: |
+            R(4,4,4;3)
+            110

@@ -1,0 +1,163 @@
+{
+  "title": "algo-mathematician — Verified Hypergraph Ramsey Lower Bounds and Breakthrough Atlas",
+  "tagline": "Machine-checked R(4,4,4;3) at least 110 (+7 over Dec 2026 public record 103) in pure-kernel Lean 4.35.0, zero-unsafe Rust solvers, independent Python -O verifiers, structural invariants, and the Math and Algorithm Breakthrough Knowledge Pack v2.0.",
+  "site_url": "https://wndi1130-dot.github.io/algo-mathematician",
+  "repo_url": "https://github.com/wndi1130-dot/algo-mathematician",
+  "updated": "2026-12-31",
+  "dataset_name": "R(4,4,4;3) Subgroup-Lifting Staircase Witnesses (n=102..109)",
+  "dataset_description": "Eight independently verified 3-colorings of complete 3-uniform hypergraphs on n=102..109 vertices with zero monochromatic K_4^(3), pushing R(4,4,4;3) to at least 110* and R_6(5;4) above 2^109, backed by pure-kernel Lean 4.35.0 proof R4_4_4_3_ge_110.",
+  "champion_r4443": {
+    "n": 109,
+    "bound": 110,
+    "gain_over_103": 7,
+    "orbits": 30132,
+    "checked4": 5563251,
+    "filename": "R4443_n109_ext_n109_plus1.txt"
+  },
+  "r4443_staircase": [
+    {
+      "bound": 103,
+      "n": 102,
+      "group": "2xF_49 + 4 fixed",
+      "orbits": 3508,
+      "checked4": 4249575,
+      "guard_310_pct": "38.43%",
+      "preserved_pct": "94.12%",
+      "sha256_short": "33c9a5126c39",
+      "filename": "R4443_n102_ext_n102_plus1.txt"
+    },
+    {
+      "bound": 104,
+      "n": 103,
+      "group": "2xF_49 + 5 fixed",
+      "orbits": 3619,
+      "checked4": 4421275,
+      "guard_310_pct": "38.13%",
+      "preserved_pct": "87.79%",
+      "sha256_short": "10aac689567b",
+      "filename": "R4443_n103_ext_n103_plus1.txt"
+    },
+    {
+      "bound": 105,
+      "n": 104,
+      "group": "2xF_49 + 6 fixed",
+      "orbits": 3736,
+      "checked4": 4598126,
+      "guard_310_pct": "38.33%",
+      "preserved_pct": "94.96%",
+      "sha256_short": "b3a6a4345f87",
+      "filename": "R4443_n104_ext_n104_plus1.txt"
+    },
+    {
+      "bound": 106,
+      "n": 105,
+      "group": "2xF_49 + 7 fixed",
+      "orbits": 3860,
+      "checked4": 4780230,
+      "guard_310_pct": "38.19%",
+      "preserved_pct": "88.99%",
+      "sha256_short": "60533dfd032a",
+      "filename": "R4443_n105_ext_n105_plus1.txt"
+    },
+    {
+      "bound": 107,
+      "n": 106,
+      "group": "14xZ_7 + 8 fixed",
+      "orbits": 27608,
+      "checked4": 4967690,
+      "guard_310_pct": "38.08%",
+      "preserved_pct": "94.61%",
+      "sha256_short": "cc8b4b56e423",
+      "filename": "R4443_n106_ext_n106_plus1.txt"
+    },
+    {
+      "bound": 108,
+      "n": 107,
+      "group": "14xZ_7 + 9 fixed",
+      "orbits": 28427,
+      "checked4": 5160610,
+      "guard_310_pct": "38.22%",
+      "preserved_pct": "97.73%",
+      "sha256_short": "6922a247ec49",
+      "filename": "R4443_n107_ext_n107_plus1.txt"
+    },
+    {
+      "bound": 109,
+      "n": 108,
+      "group": "14xZ_7 + 10 fixed",
+      "orbits": 29268,
+      "checked4": 5359095,
+      "guard_310_pct": "38.39%",
+      "preserved_pct": "89.50%",
+      "sha256_short": "0fb37457eca8",
+      "filename": "R4443_n108_ext_n108_plus1.txt"
+    },
+    {
+      "bound": 110,
+      "n": 109,
+      "group": "14xZ_7 + 11 fixed",
+      "orbits": 30132,
+      "checked4": 5563251,
+      "guard_310_pct": "38.60%",
+      "preserved_pct": "87.08%",
+      "sha256_short": "c1ad2a879373",
+      "filename": "R4443_n109_ext_n109_plus1.txt"
+    }
+  ],
+  "prior_art_audit": [
+    {
+      "constant": "R(4,4,4;3)",
+      "prior_record": ">= 103 (Hashimoto, zenodo.24624899, Nov 2026, Z_98+4, no Lean 4)",
+      "prior_url": "https://zenodo.org/records/24624899",
+      "our_status": ">= 110* (n=109, +7 over record; R_6(5;4) > 2^109 = 128x prior stepping-up)",
+      "verification": "Pure-kernel Lean 4.35.0 (67.9s) + zero-unsafe Rust + Python -O (7 negative controls)"
+    },
+    {
+      "constant": "R(5,7;4)",
+      "prior_record": ">= 859 archived (arXiv:2612.00040, PGL(2,857)); unarchived Reddit claim 865",
+      "prior_url": "https://arxiv.org/abs/2612.00040",
+      "our_status": "Positive control q=857 verified in 0.24s (Rust) / 3.8s (Python); 5-coprime PGL/PSL hunter shipped",
+      "verification": "Zero-unsafe Rust CEGAR-probSAT + clean-room Python verifier (4 negative controls)"
+    },
+    {
+      "constant": "R(6,6;4)",
+      "prior_record": ">= 685 archived (zenodo.24624899); >= 633 Lean 4 (hexagon:2612.00301v1)",
+      "prior_url": "https://zenodo.org/records/24624899",
+      "our_status": "Tracked in live record ledger (no unverified claim)",
+      "verification": "64-source primary literature audit"
+    },
+    {
+      "constant": "R(6,6;5)",
+      "prior_record": ">= 89 (zenodo.24933025, AGL(1,83)+5, dual-kernel Lean 4, Dec 2026)",
+      "prior_url": "https://zenodo.org/records/24933025",
+      "our_status": "Tracked in live record ledger + AGammaL(1,128) annealed entropy map",
+      "verification": "64-source primary literature audit"
+    }
+  ],
+  "mathematical_discoveries": [
+    {
+      "name": "Antiferromagnetic Guard-Crystal Phase",
+      "summary": "Across all 9 verified rungs (n=101..109), valid 3-colorings strongly suppress rainbow 4-subsets (2,1,1) to 34.94%-35.42% (-9.0% vs 44.44% random) while concentrating tight guard 4-subsets (3,1,0) at 38.08%-39.14% (+8.5% vs 29.63% random), with ~93.3% rigid orbits and stable color shares [34.1%, 29.8%, 36.0%]."
+    },
+    {
+      "name": "Apex-Clone (Blow-Up) Warm Start & Basin-Radius Damage Law",
+      "summary": "Cloning an existing fixed apex guarantees zero violations on every 4-subset avoiding the cloned pair, cutting initial unsatisfied clauses 10x (from ~310 to ~32) and cracking n=107 in 0.9s with 97.73% parent crystal preservation. Replacing uniform percentage kicks with clause-anchored kicks (k=1..12) and hot/cold probSAT cb ladders broke n=107, n=108, and n=109."
+    },
+    {
+      "name": "Subgroup-Lifting Staircase & Exact Group-Compressed Entropy Barrier",
+      "summary": "Descending the subgroup lattice AGL^(16)(1,F_49) (|G|=147) -> F_49 (|G|=49) -> Z_7 (|G|=7) -> {id} relaxes guard tension before packing additional fixed apexes. Exact degenerate-clause first-moment counting places the annealed barrier of 14xZ_7+r at n~113 (Lambda(112)=+144, Lambda(114)=-332) because 2+2 block clauses carry 10.7x entropy cost ln(3/2), whereas symmetry-free {id} lifts the first-moment threshold to n*=3+4*ln(3)/ln(27/26)~119.45."
+    },
+    {
+      "name": "Exact Obstruction Lemmas & False Partite-Trap Diagnosis",
+      "summary": "Proved additive sum colorings lambda(x+y+z) fail unconditionally at n>=10; proved Hill-Irving 2-graph stepping-up caps at n=16; proved multi-block cold starts like 3x37+0 jam in false low-energy minima forced into 2-colorings exceeding R(4,4;3)=13."
+    }
+  ],
+  "lean_certificates": [
+    {
+      "theorem": "R4_4_4_3_ge_110",
+      "file": "lean/Solution.lean",
+      "axioms": "[propext, Classical.choice, Quot.sound]",
+      "status": "Pure-kernel Lean 4.35.0 verified (67.9s, 11/11 jobs, zero Mathlib/sorry/native_decide)"
+    }
+  ]
+}

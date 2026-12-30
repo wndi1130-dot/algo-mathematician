@@ -1,0 +1,8 @@
+name = "r4443"
+defaultTargets = ["Solution"]
+
+[[lean_lib]]
+name = "Ramsey"
+
+[[lean_lib]]
+name = "Solution"

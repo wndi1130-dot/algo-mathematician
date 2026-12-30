@@ -1,0 +1,36 @@
+name: Verify Witnesses, Rust Solvers, and Knowledge Pack
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: clippy
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install numpy for independent zero-pruning verifier
+        run: python -m pip install --upgrade pip numpy
+      - name: Rust tests & release build (r4443-hunt & r574-hunt)
+        run: |
+          cargo test --release --manifest-path solvers/r4443-hunt/Cargo.toml
+          cargo build --release --manifest-path solvers/r4443-hunt/Cargo.toml
+          cargo test --release --manifest-path solvers/r574-hunt/Cargo.toml
+          cargo build --release --manifest-path solvers/r574-hunt/Cargo.toml
+      - name: Independent Python -O 7-negative-control self-test & exhaustive witness replay
+        run: |
+          LATEST=$(ls witnesses/r4443/R4443_n*.txt | sort -V | tail -n 1)
+          python -O verify/verify_r4443_independent.py --self-test "$LATEST"
+          python -O verify/verify_r4443_independent.py witnesses/r4443/R4443_n*.txt
+          python verify/verify_r574_independent.py --selftest witnesses/r574/R574_858_positive_control.json
+      - name: Verify SSOT docs build reproducibility
+        run: |
+          python docs/build_site.py
+          git diff --exit-code docs/index.html docs/llms.txt docs/robots.txt

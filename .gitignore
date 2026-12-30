@@ -1,0 +1,7 @@
+target/
+.lake/
+__pycache__/
+*.pyc
+boteye.sarif
+.DS_Store
+Thumbs.db

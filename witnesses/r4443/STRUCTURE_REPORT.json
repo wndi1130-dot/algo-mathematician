@@ -1,0 +1,661 @@
+[
+  {
+    "n": 101,
+    "lower_bound": 102,
+    "total_triples": 166650,
+    "total_4sets": 4082925,
+    "color_counts": [
+      56645,
+      49539,
+      60466
+    ],
+    "color_shares_pct": [
+      33.9904,
+      29.7264,
+      36.2832
+    ],
+    "signatures": {
+      "4_0_0_mono": 0,
+      "3_1_0_guard": 1597890,
+      "2_2_0_split": 1058400,
+      "2_1_1_rainbow": 1426635
+    },
+    "signature_pct": {
+      "4_0_0_mono": 0.0,
+      "3_1_0_guard": 39.1359,
+      "2_2_0_split": 25.9226,
+      "2_1_1_rainbow": 34.9415
+    },
+    "random_baseline_pct": {
+      "4_0_0_mono": 3.7037,
+      "3_1_0_guard": 29.6296,
+      "2_2_0_split": 22.2222,
+      "2_1_1_rainbow": 44.4444
+    },
+    "vertex_color_share_range_pct": [
+      [
+        32.97,
+        35.66
+      ],
+      [
+        28.85,
+        31.68
+      ],
+      [
+        32.67,
+        38.18
+      ]
+    ],
+    "label": "n101 (2xAGL16 F49+3, He Haotian baseline)",
+    "orbits": 1162,
+    "num_gens": 3
+  },
+  {
+    "n": 102,
+    "lower_bound": 103,
+    "total_triples": 171700,
+    "total_4sets": 4249575,
+    "color_counts": [
+      58264,
+      51108,
+      62328
+    ],
+    "color_shares_pct": [
+      33.9336,
+      29.7659,
+      36.3005
+    ],
+    "signatures": {
+      "4_0_0_mono": 0,
+      "3_1_0_guard": 1632975,
+      "2_2_0_split": 1113966,
+      "2_1_1_rainbow": 1502634
+    },
+    "signature_pct": {
+      "4_0_0_mono": 0.0,
+      "3_1_0_guard": 38.4268,
+      "2_2_0_split": 26.2136,
+      "2_1_1_rainbow": 35.3596
+    },
+    "random_baseline_pct": {
+      "4_0_0_mono": 3.7037,
+      "3_1_0_guard": 29.6296,
+      "2_2_0_split": 22.2222,
+      "2_1_1_rainbow": 44.4444
+    },
+    "vertex_color_share_range_pct": [
+      [
+        32.06,
+        40.79
+      ],
+      [
+        19.43,
+        31.07
+      ],
+      [
+        34.81,
+        39.78
+      ]
+    ],
+    "label": "n102 (2xF49+4, lift H1)",
+    "orbits": 3508,
+    "num_gens": 2,
+    "coadapt_from_prev": {
+      "parent_n": 101,
+      "parent_triples": 166650,
+      "preserved": 156850,
+      "preserved_pct": 94.1194,
+      "flipped": 9800,
+      "flipped_pct": 5.8806,
+      "transition_matrix_3x3": [
+        [
+          52872,
+          2646,
+          1127
+        ],
+        [
+          2303,
+          46011,
+          1225
+        ],
+        [
+          1029,
+          1470,
+          57967
+        ]
+      ]
+    }
+  },
+  {
+    "n": 103,
+    "lower_bound": 104,
+    "total_triples": 176851,
+    "total_4sets": 4421275,
+    "color_counts": [
+      61060,
+      52531,
+      63260
+    ],
+    "color_shares_pct": [
+      34.5262,
+      29.7035,
+      35.7702
+    ],
+    "signatures": {
+      "4_0_0_mono": 0,
+      "3_1_0_guard": 1685946,
+      "2_2_0_split": 1172130,
+      "2_1_1_rainbow": 1563199
+    },
+    "signature_pct": {
+      "4_0_0_mono": 0.0,
+      "3_1_0_guard": 38.1326,
+      "2_2_0_split": 26.5111,
+      "2_1_1_rainbow": 35.3563
+    },
+    "random_baseline_pct": {
+      "4_0_0_mono": 3.7037,
+      "3_1_0_guard": 29.6296,
+      "2_2_0_split": 22.2222,
+      "2_1_1_rainbow": 44.4444
+    },
+    "vertex_color_share_range_pct": [
+      [
+        23.86,
+        37.16
+      ],
+      [
+        24.79,
+        39.02
+      ],
+      [
+        32.34,
+        38.05
+      ]
+    ],
+    "label": "n103 (2xF49+5, lift H1)",
+    "orbits": 3619,
+    "num_gens": 2,
+    "coadapt_from_prev": {
+      "parent_n": 102,
+      "parent_triples": 171700,
+      "preserved": 150727,
+      "preserved_pct": 87.7851,
+      "flipped": 20973,
+      "flipped_pct": 12.2149,
+      "transition_matrix_3x3": [
+        [
+          52677,
+          3676,
+          1911
+        ],
+        [
+          5439,
+          42141,
+          3528
+        ],
+        [
+          1715,
+          4704,
+          55909
+        ]
+      ]
+    }
+  },
+  {
+    "n": 104,
+    "lower_bound": 105,
+    "total_triples": 182104,
+    "total_4sets": 4598126,
+    "color_counts": [
+      62485,
+      54203,
+      65416
+    ],
+    "color_shares_pct": [
+      34.3128,
+      29.7649,
+      35.9223
+    ],
+    "signatures": {
+      "4_0_0_mono": 0,
+      "3_1_0_guard": 1762390,
+      "2_2_0_split": 1214373,
+      "2_1_1_rainbow": 1621363
+    },
+    "signature_pct": {
+      "4_0_0_mono": 0.0,
+      "3_1_0_guard": 38.3284,
+      "2_2_0_split": 26.4102,
+      "2_1_1_rainbow": 35.2614
+    },
+    "random_baseline_pct": {
+      "4_0_0_mono": 3.7037,
+      "3_1_0_guard": 29.6296,
+      "2_2_0_split": 22.2222,
+      "2_1_1_rainbow": 44.4444
+    },
+    "vertex_color_share_range_pct": [
+      [
+        25.3,
+        38.34
+      ],
+      [
+        19.7,
+        37.37
+      ],
+      [
+        34.51,
+        41.98
+      ]
+    ],
+    "label": "n104 (2xF49+6, lift H1)",
+    "orbits": 3736,
+    "num_gens": 2,
+    "coadapt_from_prev": {
+      "parent_n": 103,
+      "parent_triples": 176851,
+      "preserved": 167932,
+      "preserved_pct": 94.9568,
+      "flipped": 8919,
+      "flipped_pct": 5.0432,
+      "transition_matrix_3x3": [
+        [
+          57776,
+          2451,
+          833
+        ],
+        [
+          1960,
+          49052,
+          1519
+        ],
+        [
+          735,
+          1421,
+          61104
+        ]
+      ]
+    }
+  },
+  {
+    "n": 105,
+    "lower_bound": 106,
+    "total_triples": 187460,
+    "total_4sets": 4780230,
+    "color_counts": [
+      63865,
+      56214,
+      67381
+    ],
+    "color_shares_pct": [
+      34.0686,
+      29.9872,
+      35.9442
+    ],
+    "signatures": {
+      "4_0_0_mono": 0,
+      "3_1_0_guard": 1825413,
+      "2_2_0_split": 1265922,
+      "2_1_1_rainbow": 1688895
+    },
+    "signature_pct": {
+      "4_0_0_mono": 0.0,
+      "3_1_0_guard": 38.1867,
+      "2_2_0_split": 26.4824,
+      "2_1_1_rainbow": 35.3308
+    },
+    "random_baseline_pct": {
+      "4_0_0_mono": 3.7037,
+      "3_1_0_guard": 29.6296,
+      "2_2_0_split": 22.2222,
+      "2_1_1_rainbow": 44.4444
+    },
+    "vertex_color_share_range_pct": [
+      [
+        25.73,
+        35.83
+      ],
+      [
+        22.07,
+        37.58
+      ],
+      [
+        33.87,
+        43.04
+      ]
+    ],
+    "label": "n105 (2xF49+7, lift H1)",
+    "orbits": 3860,
+    "num_gens": 2,
+    "coadapt_from_prev": {
+      "parent_n": 104,
+      "parent_triples": 182104,
+      "preserved": 162047,
+      "preserved_pct": 88.986,
+      "flipped": 20057,
+      "flipped_pct": 11.014,
+      "transition_matrix_3x3": [
+        [
+          56107,
+          4611,
+          1767
+        ],
+        [
+          3927,
+          46209,
+          4067
+        ],
+        [
+          2108,
+          3577,
+          59731
+        ]
+      ]
+    }
+  },
+  {
+    "n": 106,
+    "lower_bound": 107,
+    "total_triples": 192920,
+    "total_4sets": 4967690,
+    "color_counts": [
+      65730,
+      57735,
+      69455
+    ],
+    "color_shares_pct": [
+      34.0711,
+      29.9269,
+      36.002
+    ],
+    "signatures": {
+      "4_0_0_mono": 0,
+      "3_1_0_guard": 1891618,
+      "2_2_0_split": 1316644,
+      "2_1_1_rainbow": 1759428
+    },
+    "signature_pct": {
+      "4_0_0_mono": 0.0,
+      "3_1_0_guard": 38.0784,
+      "2_2_0_split": 26.5041,
+      "2_1_1_rainbow": 35.4174
+    },
+    "random_baseline_pct": {
+      "4_0_0_mono": 3.7037,
+      "3_1_0_guard": 29.6296,
+      "2_2_0_split": 22.2222,
+      "2_1_1_rainbow": 44.4444
+    },
+    "vertex_color_share_range_pct": [
+      [
+        26.34,
+        35.57
+      ],
+      [
+        21.94,
+        37.77
+      ],
+      [
+        33.24,
+        42.49
+      ]
+    ],
+    "label": "n106 (14xZ7+8, lift H2)",
+    "orbits": 27608,
+    "num_gens": 1,
+    "coadapt_from_prev": {
+      "parent_n": 105,
+      "parent_triples": 187460,
+      "preserved": 177350,
+      "preserved_pct": 94.6068,
+      "flipped": 10110,
+      "flipped_pct": 5.3932,
+      "transition_matrix_3x3": [
+        [
+          60609,
+          1946,
+          1310
+        ],
+        [
+          2369,
+          52213,
+          1632
+        ],
+        [
+          1067,
+          1786,
+          64528
+        ]
+      ]
+    }
+  },
+  {
+    "n": 107,
+    "lower_bound": 108,
+    "total_triples": 198485,
+    "total_4sets": 5160610,
+    "color_counts": [
+      67640,
+      59467,
+      71378
+    ],
+    "color_shares_pct": [
+      34.0781,
+      29.9605,
+      35.9614
+    ],
+    "signatures": {
+      "4_0_0_mono": 0,
+      "3_1_0_guard": 1972496,
+      "2_2_0_split": 1362846,
+      "2_1_1_rainbow": 1825268
+    },
+    "signature_pct": {
+      "4_0_0_mono": 0.0,
+      "3_1_0_guard": 38.2221,
+      "2_2_0_split": 26.4086,
+      "2_1_1_rainbow": 35.3692
+    },
+    "random_baseline_pct": {
+      "4_0_0_mono": 3.7037,
+      "3_1_0_guard": 29.6296,
+      "2_2_0_split": 22.2222,
+      "2_1_1_rainbow": 44.4444
+    },
+    "vertex_color_share_range_pct": [
+      [
+        26.25,
+        35.6
+      ],
+      [
+        22.12,
+        38.1
+      ],
+      [
+        33.6,
+        42.84
+      ]
+    ],
+    "label": "n107 (14xZ7+9, lift H2)",
+    "orbits": 28427,
+    "num_gens": 1,
+    "coadapt_from_prev": {
+      "parent_n": 106,
+      "parent_triples": 192920,
+      "preserved": 188534,
+      "preserved_pct": 97.7265,
+      "flipped": 4386,
+      "flipped_pct": 2.2735,
+      "transition_matrix_3x3": [
+        [
+          64262,
+          865,
+          603
+        ],
+        [
+          865,
+          56205,
+          665
+        ],
+        [
+          672,
+          716,
+          68067
+        ]
+      ]
+    }
+  },
+  {
+    "n": 108,
+    "lower_bound": 109,
+    "total_triples": 204156,
+    "total_4sets": 5359095,
+    "color_counts": [
+      69642,
+      60934,
+      73580
+    ],
+    "color_shares_pct": [
+      34.1121,
+      29.8468,
+      36.0411
+    ],
+    "signatures": {
+      "4_0_0_mono": 0,
+      "3_1_0_guard": 2057131,
+      "2_2_0_split": 1408331,
+      "2_1_1_rainbow": 1893633
+    },
+    "signature_pct": {
+      "4_0_0_mono": 0.0,
+      "3_1_0_guard": 38.3858,
+      "2_2_0_split": 26.2793,
+      "2_1_1_rainbow": 35.3349
+    },
+    "random_baseline_pct": {
+      "4_0_0_mono": 3.7037,
+      "3_1_0_guard": 29.6296,
+      "2_2_0_split": 22.2222,
+      "2_1_1_rainbow": 44.4444
+    },
+    "vertex_color_share_range_pct": [
+      [
+        25.37,
+        35.78
+      ],
+      [
+        21.57,
+        39.25
+      ],
+      [
+        32.38,
+        42.69
+      ]
+    ],
+    "label": "n108 (14xZ7+10, lift H2)",
+    "orbits": 29268,
+    "num_gens": 1,
+    "coadapt_from_prev": {
+      "parent_n": 107,
+      "parent_triples": 198485,
+      "preserved": 177649,
+      "preserved_pct": 89.5025,
+      "flipped": 20836,
+      "flipped_pct": 10.4975,
+      "transition_matrix_3x3": [
+        [
+          61166,
+          4077,
+          2397
+        ],
+        [
+          3900,
+          51469,
+          4098
+        ],
+        [
+          2625,
+          3739,
+          65014
+        ]
+      ]
+    }
+  },
+  {
+    "n": 109,
+    "lower_bound": 110,
+    "total_triples": 209934,
+    "total_4sets": 5563251,
+    "color_counts": [
+      71835,
+      62257,
+      75842
+    ],
+    "color_shares_pct": [
+      34.2179,
+      29.6555,
+      36.1266
+    ],
+    "signatures": {
+      "4_0_0_mono": 0,
+      "3_1_0_guard": 2147349,
+      "2_2_0_split": 1459507,
+      "2_1_1_rainbow": 1956395
+    },
+    "signature_pct": {
+      "4_0_0_mono": 0.0,
+      "3_1_0_guard": 38.5988,
+      "2_2_0_split": 26.2348,
+      "2_1_1_rainbow": 35.1664
+    },
+    "random_baseline_pct": {
+      "4_0_0_mono": 3.7037,
+      "3_1_0_guard": 29.6296,
+      "2_2_0_split": 22.2222,
+      "2_1_1_rainbow": 44.4444
+    },
+    "vertex_color_share_range_pct": [
+      [
+        25.44,
+        35.83
+      ],
+      [
+        21.3,
+        39.74
+      ],
+      [
+        32.8,
+        42.89
+      ]
+    ],
+    "label": "n109 (14xZ7+11, lift H2)",
+    "orbits": 30132,
+    "num_gens": 1,
+    "coadapt_from_prev": {
+      "parent_n": 108,
+      "parent_triples": 204156,
+      "preserved": 177770,
+      "preserved_pct": 87.0756,
+      "flipped": 26386,
+      "flipped_pct": 12.9244,
+      "transition_matrix_3x3": [
+        [
+          61461,
+          5139,
+          3042
+        ],
+        [
+          5191,
+          50643,
+          5100
+        ],
+        [
+          3195,
+          4719,
+          65666
+        ]
+      ]
+    }
+  }
+]
